@@ -1,5 +1,15 @@
 # Changelog
 
+## [0.1.3](https://github.com/workos/authkit-electron/compare/v0.1.2...v0.1.3) (2026-12-10)
+
+
+### Bug Fixes
+
+* **deps:** Bump @workos/authkit-session to ^0.9.1 ([#22](https://github.com/workos/authkit-electron/issues/22)) ([dfa53d7](https://github.com/workos/authkit-electron/commit/dfa53d7d26a58342ef25e17265fcfb24a6c26621))
+* **deps:** bump @workos/authkit-session to ^0.9.2 ([#25](https://github.com/workos/authkit-electron/issues/25)) ([03fc154](https://github.com/workos/authkit-electron/commit/03fc1540d2b9940c3354a5443fc13736be175b85))
+* **deps:** bump @workos/authkit-session to ^0.9.3 ([#26](https://github.com/workos/authkit-electron/issues/26)) ([f5aa9b5](https://github.com/workos/authkit-electron/commit/f5aa9b5f9dd91009187e5dfaa939331dc41b40f8))
+* trigger release PR checks with SDK App token ([#18](https://github.com/workos/authkit-electron/issues/18)) ([84cf42d](https://github.com/workos/authkit-electron/commit/84cf42d57647c5991ad9373b82d993c56a6d5ed4))
+
 ## [0.1.2](https://github.com/workos/authkit-electron/compare/v0.1.1...v0.1.2) (2026-08-14)
 
 
